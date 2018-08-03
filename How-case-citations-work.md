@@ -43,3 +43,9 @@ Currently we report only two categories, "official" and "parallel". [E.g.](https
 ```
 
 Neither of these is perfect yet -- "official" collapses official and nominative with an inconsistent format (though we have plans to separate those out), while "parallel" collapses regional and misc. We also don't capture the nuance that some regional cites _are_ the official cites -- when that occurs, we report the regional cite as "official".
+
+**Digital-first cites**
+
+When courts move to digital-only publishing, volume-series-page doesn't make sense as a format anymore. Instead they use something like “2018 Ill. 10” — [year of case] [public domain citation abbreviation] [sequential id].
+
+We don't currently have digital-only cases in CAP.
