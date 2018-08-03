@@ -27,7 +27,9 @@ _Other_: Some reporters aren't well categorized yet. F.Supp. is a selective coll
 
 **Representation in CAP**
 
-Currently we report only two categories, "official" and "parallel". [E.g.](https://capapi.org/api/v1/cases/8556004/):
+CAP occasionally knows the regional cite for a case. [E.g.](https://capapi.org/api/v1/cases/8556004/). More often we have only the official cite and not the regional cite.
+
+We report only two categories, "official" and "parallel". [E.g.](https://capapi.org/api/v1/cases/8556004/):
 
 ```
     "citations": [
