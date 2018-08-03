@@ -1,8 +1,10 @@
-Typical citations looks like this: `100 F.2d 100`. Which refers to [Volume 100] [of the Federal Reporter, 2nd Series] [Page 100]. Generally all case citations follow this format. [Vol Num] [Abbreviated name of book series] [Page Num]. With [Page Num] referring to the page on which a case starts.
+Typical citations looks like "100 F.2d 100", which refers to [Volume 100] [of the Federal Reporter, 2nd Series] [Page 100]. Generally all case citations follow the same format: [Vol Num] [Abbreviated name of book series] [Page Num], with [Page Num] referring to the page on which a case starts.
 
 **The same citation can refer to more than one case**
 
 Citations are often unique but not always. Sometimes there are multiple cases published on a page, such as very short cases with one sentence disposition (e.g. “Affirmed for reasons stated below"). Those cases would all have the same citation, and they could be differentiated only by name of the case  (“Jones v. Smith, 100 F.2d 100”, “Johnson v. Sanders, 100 F.2d 100", etc.).
+
+We don't currently know whether two substantial cases ever share the same citation -- that might happen with older, shorter cases and smaller-print books?
 
 **The same case can have more than one citation**
 
