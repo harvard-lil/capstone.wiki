@@ -42,4 +42,4 @@ Currently we report only two categories, "official" and "parallel". [E.g.](https
     ],
 ```
 
-Neither of these is perfect yet -- "official" collapses official and nominative, while "parallel" collapses regional and misc. We also don't capture the nuance that some regional cites _are_ the official cites.
+Neither of these is perfect yet -- "official" collapses official and nominative with an inconsistent format (though we have plans to separate those out), while "parallel" collapses regional and misc. We also don't capture the nuance that some regional cites _are_ the official cites -- when that occurs, we report the regional cite as "official".
